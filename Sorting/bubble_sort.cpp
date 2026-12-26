@@ -3,14 +3,14 @@
 using namespace std;
 vector<int> bubbleSort(vector<int>& nums) {
         int n = nums.size();
-        for(int i=0;i<=n-1;i++){
+        for(int i=0 ; i<n-1 ; i++ ){
             int Didswap=0;
-            for(int j=0;j<=(n-2)-i;j++){
-                if(nums[j]>nums[j+1]){
+            for(int j=0 ; j<(n-1)-i ; j++ ){
+                if( nums[j] > nums[j+1] ){
                     int temp = nums[j];
-                    nums[j]=nums[j+1];
-                    nums[j+1]=temp;
-                    Didswap=1;
+                    nums[j] = nums[j+1];
+                    nums[j+1] = temp;
+                    Didswap = 1;
                 }
             }
             if(Didswap==0){
